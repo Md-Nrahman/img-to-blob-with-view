@@ -1,0 +1,41 @@
+{
+  "name": "img-to-blob-with-view",
+  "version": "2.0.0",
+  "description": "Turn a picked, dropped or pasted image into a checked Blob and show a preview, without leaking object URLs.",
+  "keywords": [
+    "image",
+    "blob",
+    "preview",
+    "upload",
+    "file",
+    "input",
+    "object-url",
+    "validation",
+    "react",
+    "browser"
+  ],
+  "license": "ISC",
+  "author": "Md. Naimur Rahman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Md-Nrahman/img-to-blob-with-view.git"
+  },
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "types": "./index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2"
+  }
+}
